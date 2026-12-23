@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # DataPilot -- Agentic AI Data Scientist
 
 DataPilot is an autonomous AI Data Scientist. You upload a dataset and tell
