@@ -1,0 +1,18 @@
+# Environment & Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Java / Maven / Spring Boot
+target/
+*.jar
+*.war
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
