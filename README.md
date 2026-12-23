@@ -181,6 +181,3 @@ pytest tests/ -v
 Python · LangGraph · FastAPI · Qwen (via DashScope / HF, OpenAI-compatible
 tool calling) · pandas · pydantic
 =======
-# datapilot
-Data processing and visualizing agent
->>>>>>> a303343aa5632560f5d52bd0c64f1febc39d17d3
